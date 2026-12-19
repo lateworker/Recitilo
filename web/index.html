@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f2b29">
+  <title>Recitilo · 记诵</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b23a2b'/%3E%3Ctext x='32' y='45' font-size='38' font-family='serif' font-weight='700' text-anchor='middle' fill='%23fff7eb'%3E诵%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="paper-texture" aria-hidden="true"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-seal" aria-hidden="true">诵</div>
+        <div class="brand-text">
+          <div class="brand-name">Recitilo</div>
+          <div class="brand-sub">记诵 · 日课</div>
+        </div>
+      </div>
+
+      <div class="deck-switcher">
+        <label class="deck-label" for="deck-select">当前词库</label>
+        <div class="deck-select-wrap">
+          <select id="deck-select" aria-label="选择词库"></select>
+        </div>
+        <div class="deck-meta" id="deck-meta">加载中…</div>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="主导航"></nav>
+
+      <div class="sidebar-foot">
+        <div class="side-quote">“不积跬步，无以至千里。”</div>
+        <div class="side-small">数据仅保存在本机 · 离线可用</div>
+      </div>
+    </aside>
+
+    <div class="mobile-bar">
+      <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="mobile-brand"><span class="mobile-seal">诵</span> Recitilo</div>
+      <select id="mobile-deck-select" class="mobile-deck" aria-label="选择词库"></select>
+    </div>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="main" id="main" tabindex="-1">
+      <div class="loading-screen">
+        <div class="loading-seal">诵</div>
+        <p>正在翻阅书卷…</p>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-root" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
